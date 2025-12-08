@@ -1,0 +1,6 @@
+CREATE LOGIN [BA\sqlprecios]
+    FROM WINDOWS WITH DEFAULT_LANGUAGE = [Español];
+
+
+GO
+

@@ -1,0 +1,41 @@
+CREATE TABLE [dbo].[Impresion0901] (
+    [Id]                INT             IDENTITY (1, 1) NOT NULL,
+    [CodProducto]       VARCHAR (10)    NOT NULL,
+    [Fecha]             DATETIME        CONSTRAINT [DF_Precios_Impresion8_Fecha] DEFAULT (getdate()) NULL,
+    [Titulo]            VARCHAR (150)   NULL,
+    [Descripcion]       VARCHAR (500)   NULL,
+    [Origen]            VARCHAR (50)    NULL,
+    [CantidadCuotas]    INT             NULL,
+    [TextoAleatorio]    VARCHAR (150)   NULL,
+    [NivelDiscontinuo]  INT             NULL,
+    [EsOferta]          BIT             NULL,
+    [EsOutlet]          BIT             NULL,
+    [SoloContado]       BIT             NULL,
+    [SoloCuotas]        BIT             NULL,
+    [Foto]              VARCHAR (200)   NULL,
+    [Marca]             VARCHAR (200)   NULL,
+    [EsOfertaCatalogo]  BIT             NULL,
+    [EstadoOutlet]      VARCHAR (1)     NULL,
+    [Cft]               DECIMAL (10, 2) NULL,
+    [Tea]               DECIMAL (10, 2) NULL,
+    [TextoPagoDiferido] VARCHAR (200)   NULL,
+    [Merckup]           VARCHAR (50)    NULL,
+    [QR]                VARCHAR (200)   NULL,
+    [IdLegales]         INT             NOT NULL,
+    [IdLeyendas]        INT             NOT NULL,
+    [Idformato]         INT             NULL,
+    [IdSucursalUnico]   INT             NULL,
+    [Idusuario]         INT             NULL,
+    [CantidadMuestra]   INT             NULL,
+    [Atributo1]         VARCHAR (255)   NULL,
+    [Atributo2]         VARCHAR (255)   NULL,
+    [Atributo3]         VARCHAR (255)   NULL,
+    [Atributo4]         VARCHAR (255)   NULL,
+    CONSTRAINT [PK_Impresion_Usuarios] PRIMARY KEY CLUSTERED ([Id] ASC),
+    CONSTRAINT [FK_Impresion8_Legales] FOREIGN KEY ([IdLegales]) REFERENCES [dbo].[Legales] ([Id]),
+    CONSTRAINT [FK_Impresion8_Leyendas] FOREIGN KEY ([IdLeyendas]) REFERENCES [dbo].[Leyendas] ([Id])
+);
+
+
+GO
+

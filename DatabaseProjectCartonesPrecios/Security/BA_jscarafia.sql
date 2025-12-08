@@ -1,0 +1,6 @@
+CREATE LOGIN [BA\jscarafia]
+    FROM WINDOWS WITH DEFAULT_LANGUAGE = [Español];
+
+
+GO
+

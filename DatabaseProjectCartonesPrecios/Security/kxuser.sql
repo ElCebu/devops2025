@@ -1,0 +1,5 @@
+CREATE USER [kxuser] WITHOUT LOGIN;
+
+
+GO
+
